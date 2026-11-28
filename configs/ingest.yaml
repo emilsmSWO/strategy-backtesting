@@ -1,0 +1,10 @@
+# Example values only; bt.ingest is not implemented yet.
+market: spot
+symbols:
+  - BTCUSDT
+source: https://data.binance.vision
+raw_dir: /nas/binance/raw
+trades_dir: /nas/binance/trades
+temp_dir: /data/work
+memory_limit: 800MB
+threads: 2

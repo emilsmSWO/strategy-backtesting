@@ -1,0 +1,18 @@
+run:
+  name: rsi_eth_15m_with_4h_trend
+  market: spot
+  symbol: ETHUSDT
+  period:
+    start: "2023-01-01"
+    end: "2024-12-31"
+  data_mode: candles
+
+strategy:
+  type: rsi
+  entry_tf: 15m
+  trend_tf: 4h
+  params:
+    rsi_period: 14
+    rsi_buy_below: 30
+    rsi_sell_above: 70
+    trend_filter: ema_200
