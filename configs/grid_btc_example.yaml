@@ -1,0 +1,27 @@
+run:
+  name: grid_btc_baseline
+  market: spot
+  symbol: BTCUSDT
+  period:
+    start: "2024-01-01"
+    end: "2024-12-31"
+  data_mode: ticks
+
+account:
+  initial_quote: 10000
+  fee_maker: 0.001
+  fee_taker: 0.001
+  slippage_bps: 0
+
+exchange_rules:
+  tick_size: 0.01
+  step_size: 0.00001
+  min_notional: 5
+
+strategy:
+  type: grid
+  params:
+    lower: 40000
+    upper: 70000
+    levels: 40
+    order_size_quote: 200
